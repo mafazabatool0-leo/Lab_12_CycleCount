@@ -44,5 +44,3 @@ The app's sliders and select boxes constrain values to their allowed ranges. For
 ## Limitation
 The source data represents one bike-sharing system in 2011–2012. Weather patterns, local transport habits, fleet size and current demand may differ. Predictions should be checked against local operational data.
 
-## Important
-The model file is generated locally by `train_model.py`; it is not included in source control. Do not commit virtual environments or private data.
